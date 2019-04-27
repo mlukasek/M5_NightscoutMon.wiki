@@ -31,7 +31,7 @@ You have to update M5NS.INI file to your requirements. As a minimum you will nee
 `show_mgdl = 0` – use 0 to display values in mmol/L or 1 for mg/dl
 
 
-- following values are always in mmol/L, please divide by 18 your mg/dl values
+- following values are in mmol/L or mg/dl depending on the previous "show_mgdl" key value
 
 `yellow_low = 4.5` – glycemia values under this value will be displayed in yellow color
 
