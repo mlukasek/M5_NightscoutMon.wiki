@@ -19,7 +19,7 @@ You will need Wi-Fi or a smartphone allowing Wi-Fi tethering since internet acce
 
 </br>
 
-A micro SD card is mandatory to hold your settings, it doesn't need to have a large capacity.
+A micro SD card is **optional** if you want to have different sets of settings, it doesn't need to have a large capacity. When booting the M5Stack with an SD memory it will use values from it, else it will use those in the device memory.
 *Newer M5Stack Basic and Grey don't like SanDisk Ultra SD memories, try Kingston or some no-brand memories, 16Gb or even 8Gb (and less) are more than enough.*
 
 </br>
@@ -27,6 +27,8 @@ A micro SD card is mandatory to hold your settings, it doesn't need to have a la
 If you don't want to keep your device permanently connected to and USB charger (having one is **mandatory** but any charger will do) you'll need to buy one ore more battery extensions. See [this](https://github.com/mlukasek/M5_NightscoutMon#battery) for normal battery lifetime.
 
 [[/images/Hardware02.png|ALT TEXT]]
+
+[[/images/Hardware04.png|ALT TEXT]]
 
 </br>
 
@@ -48,7 +50,7 @@ You need a computer to program your M5Stack.
 
 </br>
 
-### Setup with [web server](./Setup)
+### Setup with [SoftAP and web server](./Setup)
 
 ### See the latest features in [CHANGELOG](https://github.com/mlukasek/M5_NightscoutMon/blob/master/CHANGELOG.md)
 

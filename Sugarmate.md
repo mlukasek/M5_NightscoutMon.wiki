@@ -38,13 +38,11 @@ Note the http address here, this is the one you'll have to setup in the M5Stack 
 
 </br>
 
-It will look like 
+This is the string you will need to put instead of your Nightscout string:
 
 ```
-nightscout = sugarmate.io/api/v1/XXXXXX/latest.json
+sugarmate.io/api/v1/XXXXXX/latest.json
 ```
-
-in your M5NS.ini file, on the SD memory.
 
 </br>
 
