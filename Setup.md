@@ -11,7 +11,12 @@ You still can configure manually your SD memory as explained [here](./MicroSD), 
 
 </br>
 
-# Setup with web SoftAP
+# Initial setup
+
+</br>
+
+When you first boot the programmed device it will start in [SoftAP](https://en.wikipedia.org/wiki/SoftAP) mode: your M5Stack will behave like if it is a Wi-Fi access point. It will be waiting for you to connect to it (at the web address [http://192.168.0.1](http://192.168.0.1)) with your phone or computer so that you can easily configure it to join your own Wi-Fi (home, work, tethering, ...).   
+This state will be only necessary for a short time: once it will be connected to your own Wi-Fi, you will be able to access it from any device connected to that same Wi-Fi. 
 
 </br>
 
@@ -29,13 +34,23 @@ Use the password provided on the M5Stack (`SSID passphrase`) screen to connect.
 
 Open a browser to setup the device. Go to the following page: [http://192.168.0.1](http://192.168.0.1)
 
-*Note: If you also have a computer it is recommended to setup only your Wi-Fi, save and continue with the web server.*
+*Note: If you want, you can complete setup now with your phone (but you won't be able to update the firmware) see [here](./Setup#edit-your-settings).*
 
-You can also complete the setup now with your phone if you want.
+It is recommended that you setup only your Wi-Fi for now. On the page that opened, scroll down to `WiFi Configuration` and select `edit`.
 
-Continue [here](./Setup#edit-your-settings).
+[[/images/SetupM512.png|ALT TEXT]]
 
-If you need to reset your device to boot in SoftAP, hold the left button pressed, reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up.
+Using the drop down list, select your Wi-Fi and type the security key below, and then OK.
+
+[[/images/SetupM513.png|ALT TEXT]]
+
+Back to the main menu, save the configuration.
+
+[[/images/SetupM502.png|ALT TEXT]]
+
+Once saved, reset your device (red button on the left side) and continue below.
+
+If you need to make your device boot in SoftAP, hold the left button pressed, reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up.
 
 </br>
 
@@ -43,11 +58,15 @@ If you need to reset your device to boot in SoftAP, hold the left button pressed
 
 </br>
 
+Now that your M5Stack has been configured to connect to your Wi-Fi network, you can connect to it in order to complete or change its configuration (any time, with any device on the same network).
+
+</br>
+
 Plug your device or reset it (red button on the side), it should boot-up like this
 
 [[/images/ProgM502.png|ALT TEXT]]
 
-(If it remains like this you need to fix your Wi-Fi information that's probably wrong.)
+(If it remains like this you need to fix your Wi-Fi information that's probably wrong: reset with the side red button and keep the left button pressed until the Wi-Fi pairing screen shows-up and go back to [SoftAP](#setup-with-web-softap) to check your Wi-Fi credentials).
 
 [[/images/SetupM510.png|ALT TEXT]]
 
