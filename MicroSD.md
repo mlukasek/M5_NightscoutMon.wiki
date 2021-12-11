@@ -64,12 +64,6 @@ nightscout = http://yoursite.herokuapp.com
 token = your_security_token
 ```
 
-If you're using a Sugarmate json (see [here](./Sugarmate) how to do this) add it like this:
-
-```
-nightscout = sugarmate.io/api/v1/XXXXXX/latest.json
-```
-
 Make sure the local web server is enabled, like this you'll continue the configuration with a browser later.
 
 ```
