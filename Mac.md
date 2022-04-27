@@ -141,10 +141,22 @@ A new terminal will open.
 
 </br>
 
+#### If you're using an M5Stack Basic:
+
 Copy and paste the following command verifying the port is identical to the one you noted before:
 
 ```
 esptool.py --chip esp32 --port /dev/cu.SLAB_USBtoUART --baud 921600 --before default_reset --after hard_reset write_flash -z --flash_freq 40m 0x1000 bootloader_0x1000.bin 0x10000 M5_NightscoutMon.ino.bin 0x8000 M5_NightscoutMon.ino.partitions.bin
+```
+
+</br>
+
+#### If you're using an M5Stack Core 2:
+
+Copy and paste the following command verifying the port is identical to the one you noted before:
+
+```
+esptool.py --chip esp32 --port /dev/cu.SLAB_USBtoUART --baud 921600 --before default_reset --after hard_reset write_flash -z --flash_mode dio --flash_freq 40m --flash_size detect 0x7ff000 bootloader_0x1000.bin 0x10000 M5_NightscoutMon.ino.bin 0x8000 M5_NightscoutMon.ino.partitions.bin
 ```
 
 </br>
