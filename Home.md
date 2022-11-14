@@ -9,6 +9,11 @@
 
 ## Getting started
 
+You need a [Nightscout site](https://nightscout.github.io/nightscout/new_user/) or [Gluroo](https://gluroo.com/) Nightscout URL.  
+*Note: Railway Nightscout requires a custom version.*
+
+</br>
+
 You need an M5Stack device, like the **Basic Core** or the **Core2** ESP32 IoT Development Kit. **GREY** and **FIRE** devices can also be used but they don't add value. You can buy it from the [vendor](https://m5stack.com/collections/m5-core), on [AliExpress](https://www.aliexpress.com/store/3226069) or online sellers like Amazon.
 
 [[/images/Hardware01.png|ALT TEXT]]
