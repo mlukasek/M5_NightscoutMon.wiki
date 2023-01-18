@@ -15,6 +15,9 @@ This guide explains step by step how to program your M5Stack with the ESPTool ut
 - Go here: https://docs.m5stack.com/#/en/arduino/arduino_development and download the driver.
 
 [[/images/InstallMac01.png|ALT TEXT]]
+
+- If the driver above doesn't work (Big Sur and upwards), you can find alternative drivers (CH9202 and CH341SER) here: [https://github.com/m5stack/M5EPD/issues/47](https://github.com/m5stack/M5EPD/issues/47)
+
 </br>
 
 #### If you’re running an older iOS version
