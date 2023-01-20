@@ -49,13 +49,13 @@ You need a computer to program your M5Stack.
 
 </br>
 
-### "Easy" install guide with [Windows](./wiki/Windows)
+### "Easy" install guide with [Windows](./Windows)
 
-### "Easy" install guide with [Mac](./wiki/Mac)
+### "Easy" install guide with [Mac](./Mac)
 
 </br>
 
-### Setup with [SoftAP and web server](./wiki/Setup)
+### Setup with [SoftAP and web server](./Setup)
 
 ### See the latest features in [CHANGELOG](https://github.com/mlukasek/M5_NightscoutMon/blob/master/CHANGELOG.md)
 
