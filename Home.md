@@ -29,7 +29,11 @@ A micro SD card is **optional** if you want to have different sets of settings, 
 
 </br>
 
-If you don't want to keep your device permanently connected to and USB charger (having one is **mandatory** but any charger will do) you'll need to buy one ore more battery extensions. See [this](https://github.com/mlukasek/M5_NightscoutMon#battery) for normal battery lifetime.
+If you have M5Stack Basic Core and don't want to keep your device permanently connected to a USB charger (having one is **mandatory** but any charger will do) you'll need to buy one or more battery extensions (M5Stack module 700mAh LiPo). See [this](https://github.com/mlukasek/M5_NightscoutMon#battery) for normal battery lifetime.
+
+M5Stack Core2 unit has a battery of 500 mAh embedded in the case. Buying of M5GO bottom2 with the additional 500 mAh battery does not bring any value, because if you connect this extra battery, the internal battery must be disconnected.
+
+Installing the M5Stack module 700mAh LiPo into M5Stack Basic Core:
 
 [[/images/Hardware02.png|ALT TEXT]]
 
